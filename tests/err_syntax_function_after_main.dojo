@@ -1,0 +1,5 @@
+-- EXPECT: syntax error
+hajime
+matte
+Void f ^_ _^
+Osaekomi

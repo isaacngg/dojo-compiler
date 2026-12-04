@@ -1,0 +1,5 @@
+-- EXPECT: Line 4: cannot assign a Chi value to 'x' (Soto)
+hajime
+    Soto x : 1
+    x ~ 'A'
+matte

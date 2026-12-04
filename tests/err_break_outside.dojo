@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: 'Kuzushi' used outside a loop
+hajime
+    Kuzushi
+matte

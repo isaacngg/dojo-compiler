@@ -1,0 +1,2 @@
+-- EXPECT: syntax error
+-- nothing but a comment

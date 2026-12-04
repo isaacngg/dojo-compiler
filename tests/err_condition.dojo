@@ -1,0 +1,7 @@
+-- EXPECT: Line 4: condition must be Soto, got Kochi
+hajime
+    Kochi s : "a"
+    Renrakuwaza ^_ s _^
+        Kiai s
+    Osaekomi
+matte

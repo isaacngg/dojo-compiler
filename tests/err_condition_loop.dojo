@@ -1,0 +1,6 @@
+-- EXPECT: Line 3: condition must be Soto, got Uchi
+hajime
+    Tomoe-nage ^_ 1.5 _^
+        Kuzushi
+    Osaekomi
+matte

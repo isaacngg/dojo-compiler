@@ -1,0 +1,8 @@
+-- EXPECT: Line 3: undeclared function 'g'
+Void f ^_ _^
+    g ^_ _^
+Osaekomi
+Void g ^_ _^
+Osaekomi
+hajime
+matte

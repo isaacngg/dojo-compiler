@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: 'Seoi-nage' used outside a function
+hajime
+    Seoi-nage 1
+matte

@@ -1,0 +1,11 @@
+-- EXPECT: Line 7: undeclared variable 'x'
+-- EXPECT: Line 8: duplicate variable 'a'
+-- EXPECT: Line 9: 'Kuzushi' used outside a loop
+-- EXPECT: Line 10: cannot assign a Kochi value to 'a' (Soto)
+hajime
+    Soto a : 1
+    a ~ x
+    Soto a : 2
+    Kuzushi
+    a ~ "no"
+matte

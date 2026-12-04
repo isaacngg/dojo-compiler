@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: unterminated character literal
+hajime
+    Chi c : 'a
+matte

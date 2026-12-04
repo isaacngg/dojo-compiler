@@ -1,0 +1,11 @@
+hajime
+    Soto a : 2 + 3 * 4
+    Soto b : (2 + 3) * 4
+    Soto c : 10 % 3
+    Uchi d : 1 + 2.5
+    Uchi e : a / 2
+    Soto f : NOT 0
+    Soto g : 1 < 2 AND 3 >= 3 OR 0
+    Uchi w : 3
+    Soto h : a - b - c
+matte

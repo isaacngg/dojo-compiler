@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: syntax error
+hajime
+    Soto a 1
+matte

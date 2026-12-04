@@ -1,0 +1,6 @@
+-- EXPECT: Line 5: cannot initialize 'x' (Soto) with a Void value
+Void f ^_ _^
+Osaekomi
+hajime
+    Soto x : f ^_ _^
+matte

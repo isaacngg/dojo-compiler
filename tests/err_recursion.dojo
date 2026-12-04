@@ -1,0 +1,6 @@
+-- EXPECT: Line 3: recursion is not allowed: 'f' calls itself
+Soto f ^_ Soto n _^
+    Seoi-nage f ^_ n _^
+Osaekomi
+hajime
+matte

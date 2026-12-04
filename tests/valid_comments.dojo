@@ -1,0 +1,5 @@
+-- only comments around
+hajime -- start
+    Soto a : 1 -- trailing comment
+    -- full line comment
+matte -- end

@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: cannot initialize 'x' (Soto) with a Kochi value
+hajime
+    Soto x : "text"
+matte

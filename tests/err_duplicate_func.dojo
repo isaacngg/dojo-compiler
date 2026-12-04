@@ -1,0 +1,7 @@
+-- EXPECT: Line 4: duplicate function 'f'
+Void f ^_ _^
+Osaekomi
+Void f ^_ _^
+Osaekomi
+hajime
+matte

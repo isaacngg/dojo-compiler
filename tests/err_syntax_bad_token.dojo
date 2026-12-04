@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: unexpected character: @
+hajime
+    Soto a : @
+matte

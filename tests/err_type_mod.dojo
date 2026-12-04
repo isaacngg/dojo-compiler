@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: operator '%' cannot be applied to Uchi and Soto
+hajime
+    Soto x : 5.0 % 2
+matte

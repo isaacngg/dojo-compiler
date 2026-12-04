@@ -1,0 +1,6 @@
+-- EXPECT: Line 5: cannot print a Void value
+Void f ^_ _^
+Osaekomi
+hajime
+    Kiai f ^_ _^
+matte

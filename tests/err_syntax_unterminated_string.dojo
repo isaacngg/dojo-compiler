@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: unterminated string
+hajime
+    Kochi s : "abc
+matte

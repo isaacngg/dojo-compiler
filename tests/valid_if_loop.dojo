@@ -1,0 +1,19 @@
+hajime
+    Soto i : 0
+    Tomoe-nage ^_ i < 10 _^
+        Renrakuwaza ^_ i == 3 _^
+            Kuzushi
+        Kaeshi
+            i /+
+        Osaekomi
+        i /+
+    Osaekomi
+    Renrakuwaza ^_ i > 100 _^
+        Kiai "big"
+    Osaekomi
+    Kochi s : "a"
+    Renrakuwaza ^_ s == "a" _^
+        Kiai 1
+    Osaekomi
+    i /-
+matte

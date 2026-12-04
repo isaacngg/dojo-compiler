@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: undeclared function 'foo'
+hajime
+    foo ^_ _^
+matte

@@ -1,0 +1,6 @@
+-- EXPECT: Line 4: function 'f' must return a Soto value
+Soto f ^_ _^
+    Kiai 1
+Osaekomi
+hajime
+matte

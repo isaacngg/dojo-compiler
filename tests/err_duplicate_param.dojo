@@ -1,0 +1,6 @@
+-- EXPECT: Line 2: duplicate parameter 'a'
+Soto f ^_ Soto a | Soto a _^
+    Seoi-nage a
+Osaekomi
+hajime
+matte

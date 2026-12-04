@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: variable 'x' cannot be Void
+hajime
+    Void x : 1
+matte

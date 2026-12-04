@@ -1,0 +1,6 @@
+-- EXPECT: Line 3: return type mismatch in 'f': expected Soto, got Kochi
+Soto f ^_ _^
+    Seoi-nage "x"
+Osaekomi
+hajime
+matte

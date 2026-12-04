@@ -1,0 +1,5 @@
+-- EXPECT: Line 4: duplicate variable 'a'
+hajime
+    Soto a : 1
+    Soto a : 2
+matte

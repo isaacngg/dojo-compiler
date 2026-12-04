@@ -1,0 +1,12 @@
+hajime
+    Soto a : 65
+    Uchi f : a /tai-otchi/ Uchi
+    Soto b : f /tai-otchi/ Soto
+    Chi c : a /tai-otchi/ Chi
+    Soto d : c /tai-otchi/ Soto
+    Kochi s1 : a /tai-otchi/ Kochi
+    Kochi s2 : f /tai-otchi/ Kochi
+    Kochi s3 : c /tai-otchi/ Kochi
+    Kochi s4 : s1 /tai-otchi/ Kochi
+    Soto e : (1 + 2) /tai-otchi/ Uchi /tai-otchi/ Soto
+matte

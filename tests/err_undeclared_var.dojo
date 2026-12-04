@@ -1,0 +1,5 @@
+-- EXPECT: Line 4: undeclared variable 'x'
+hajime
+    Soto a : 1
+    a ~ x
+matte

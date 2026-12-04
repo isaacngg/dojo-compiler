@@ -1,0 +1,7 @@
+-- EXPECT: Line 6: function 'add' expects 2 argument(s), got 1
+Soto add ^_ Soto a | Soto b _^
+    Seoi-nage a + b
+Osaekomi
+hajime
+    Soto r : add ^_ 1 _^
+matte

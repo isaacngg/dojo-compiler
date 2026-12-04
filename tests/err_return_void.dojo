@@ -1,0 +1,6 @@
+-- EXPECT: Line 3: Void function 'f' cannot return a value
+Void f ^_ _^
+    Seoi-nage 1
+Osaekomi
+hajime
+matte

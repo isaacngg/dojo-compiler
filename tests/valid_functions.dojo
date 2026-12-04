@@ -1,0 +1,30 @@
+Soto add ^_ Soto a | Soto b _^
+    Seoi-nage a + b
+Osaekomi
+
+Void greet ^_ Kochi who _^
+    Kiai "Hello " + who
+Osaekomi
+
+Soto zero ^_ _^
+    Seoi-nage 0
+Osaekomi
+
+Soto twice ^_ Soto x _^
+    Soto r : add ^_ x | x _^
+    Seoi-nage r
+Osaekomi
+
+Void bye ^_ _^
+    Kiai "bye"
+    Seoi-nage
+Osaekomi
+
+hajime
+    Soto r : add ^_ 5 | 3 _^
+    greet ^_ "Takeshi" _^
+    r ~ twice ^_ zero ^_ _^ _^
+    Uchi u : add ^_ 1 | 2 _^
+    Kiai r + add ^_ 1 | 1 _^
+    bye ^_ _^
+matte

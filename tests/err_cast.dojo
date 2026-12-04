@@ -1,0 +1,5 @@
+-- EXPECT: Line 4: cannot cast Kochi to Soto
+hajime
+    Kochi s : "5"
+    Soto n : s /tai-otchi/ Soto
+matte

@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: operator '+' cannot be applied to Soto and Kochi
+hajime
+    Soto x : 1 + "a"
+matte

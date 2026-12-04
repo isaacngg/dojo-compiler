@@ -1,0 +1,7 @@
+-- EXPECT: Line 6: argument 2 of 'add': expected Soto, got Kochi
+Soto add ^_ Soto a | Soto b _^
+    Seoi-nage a + b
+Osaekomi
+hajime
+    Soto r : add ^_ 1 | "x" _^
+matte

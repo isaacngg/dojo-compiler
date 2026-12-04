@@ -1,0 +1,11 @@
+-- all four types, assignment, widening
+hajime
+    Soto age : 20
+    Uchi h : 1.75
+    Kochi name : "Takeshi"
+    Chi grade : 'A'
+    age ~ 21
+    h ~ age
+    name ~ "Ken"
+    grade ~ 'B'
+matte

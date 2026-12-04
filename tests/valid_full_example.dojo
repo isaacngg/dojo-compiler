@@ -1,0 +1,33 @@
+Soto add ^_ Soto a | Soto b _^
+    Seoi-nage a + b
+Osaekomi
+
+Void announce ^_ Kochi name | Soto power _^
+    Kiai name + " has power:"
+    Kiai power
+Osaekomi
+
+hajime
+    Kochi fighter : ""
+    Soto total : 0
+    Soto round : 0
+
+    Kiai "Enter your name:"
+    Ukemi fighter
+
+    Tomoe-nage ^_ round < 10 _^
+        Renrakuwaza ^_ round == 7 _^
+            Kuzushi
+        Osaekomi
+        total ~ add ^_ total | round _^
+        round /+
+    Osaekomi
+
+    announce ^_ fighter | total _^
+
+    Renrakuwaza ^_ total >= 10 AND round > 3 _^
+        Kiai "Victory!"
+    Kaeshi
+        Kiai "Keep training!"
+    Osaekomi
+matte

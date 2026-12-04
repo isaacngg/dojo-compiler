@@ -1,0 +1,4 @@
+-- EXPECT: Line 3: invalid character literal 'ab' (must hold exactly one character)
+hajime
+    Chi c : 'ab'
+matte

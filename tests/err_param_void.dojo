@@ -1,0 +1,6 @@
+-- EXPECT: Line 2: parameter 'x' cannot be Void
+Soto f ^_ Void x _^
+    Seoi-nage 1
+Osaekomi
+hajime
+matte

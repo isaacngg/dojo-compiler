@@ -1,0 +1,5 @@
+-- EXPECT: Line 4: operator '/+' requires a numeric variable, 's' is Kochi
+hajime
+    Kochi s : "a"
+    s /+
+matte
